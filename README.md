@@ -61,7 +61,9 @@ You start with five overlays. Add more on the **Layouts** page, and drag them in
 
 To remove Pacecraft, use **Settings > Apps > Installed apps** in Windows. You can keep your settings and laps, or remove everything.
 
-**Prefer not to install?** The **Pacecraft-…-beta.zip** has the same app in a folder: unzip the whole folder and double-click **Pacecraft**. If you have the 0.0.1 beta, get this version once from this page; after that, **Update and restart** in Settings, About does it for you.
+**Prefer not to install?** The **Pacecraft-…-beta.zip** has the same app in a folder: unzip the whole folder and double-click **Pacecraft**. A zip copy stays a zip copy when it updates. To change to the installed version later, run the installer the same way.
+
+**Coming from the 0.0.1 beta?** Quit it, run the installer, open Pacecraft once, then delete the old 0.0.1 folder. Your settings and laps in `Documents\Pacecraft` stay where they are. From 0.0.2 on, **Update and restart** in Settings, About keeps you up to date.
 
 ## Good to know
 
