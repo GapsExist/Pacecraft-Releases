@@ -77,4 +77,4 @@ In Pacecraft, go to **Settings > About > Report a problem**. It saves a report f
 
 © 2026 Pacecraft. All rights reserved. The beta is free to use for testing; please share a link to this page rather than the file. It is provided as it is, without any warranty. Licences for the open-source parts are in the `Licences` folder of the download.
 
-Pacecraft is not affiliated with or endorsed by iRacing. iRacing® is a registered trademark of iRacing.com Motorsport Simulations, LLC. Car maker names and logos are trademarks of their owners and only show which maker built each car.
+Pacecraft is not affiliated with or endorsed by iRacing or Garage 61. iRacing® is a registered trademark of iRacing.com Motorsport Simulations, LLC. Garage 61 is a trademark of its owner. Car maker names and logos are trademarks of their owners and only show which maker built each car.
