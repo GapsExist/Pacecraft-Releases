@@ -73,10 +73,10 @@ To remove Pacecraft, use **Settings > Apps > Installed apps** in Windows. You ca
 
 ## Found a problem?
 
-In Pacecraft, go to **Settings > About > Report a problem**. It saves a report file (with names taken out) and opens Pacecraft's [Discord](https://discord.gg/vN5SxPPsKA). Post in **#bug-reports**: say what happened and what you expected, and attach the file. You can also open an [issue](../../issues) here; issues are public, so read through the file first.
+In Pacecraft, go to **Settings > About > Report a problem**. It saves a report file (with names taken out) and opens Pacecraft's [Discord](https://discord.gg/TYWfK6kyW2). Post in **#bug-reports**: say what happened and what you expected, and attach the file. You can also open an [issue](../../issues) here; issues are public, so read through the file first.
 
 ## Legal
 
-© 2026 Pacecraft. All rights reserved. The beta is free to use for testing; please share a link to this page rather than the file. It is provided as it is, without any warranty. Licences for the open-source parts are in the `Licences` folder of the download.
+© 2026 Gaps Exist. All rights reserved. The beta is free to use for your own sim racing, and you are welcome to show it in videos and streams. Please share an invite to [Pacecraft's Discord](https://discord.gg/TYWfK6kyW2) rather than the file. Pacecraft may not be copied, changed, passed on, decompiled or reverse engineered, except where the law gives you that right. It is provided as it is, without any warranty. Licences for the open-source parts are in the `Licences` folder of the download.
 
 Pacecraft is not affiliated with or endorsed by iRacing or Garage 61. iRacing® is a registered trademark of iRacing.com Motorsport Simulations, LLC. Garage 61 is a trademark of its owner. Car maker names and logos are trademarks of their owners and only show which maker built each car.
